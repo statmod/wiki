@@ -11,8 +11,10 @@ title: "522 гр., все. Многомерный анализ данных"
 Полные файлы лекций, обновляемые с исправлением ошибок, см. на Github (сообщайте об опечатках!):  
 [SVD + АГК + ФА](https://github.com/neg99/NE_DataAnalysis/blob/master/MDA/SvdPcaFA.pdf)  
 [DiscrimA+ClustA](https://github.com/neg99/NE_DataAnalysis/blob/master/MDA/ClassClust.pdf)  
-[Заметки по анализу соответствий](../../assets/study/fall2023/5stat_lecture/correspondence.pdf)  
-[Заметки по каноническому корреляционному анализу](../../assets/study/fall2023/5stat_lecture/cca.pdf)
+[Заметки по анализу соответствий](../../assets/study/fall2026/5stat_lecture/correspondence_expanded.pdf)  
+[Заметки по каноническому корреляционному анализу](../../assets/study/fall2026/5stat_lecture/cca_expanded.pdf)  
+[Спектральная кластеризация: конспект](../../assets/study/fall2026/5stat_lecture/SpectralClustering.pdf)  
+[Спектральная кластеризация: слайды](../../assets/study/fall2026/5stat_lecture/SpectralClustering_slides.pdf)
 
 
 #### Коллоквиум
