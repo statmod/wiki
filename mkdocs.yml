@@ -64,21 +64,21 @@ extra:
 
 nav:
   - Home: index.md
-  - "Преподаватели": staff/index.md
+  - "Преподаватели":
+    - Overview: staff/index.md
+    - "Расписание": staff/schedule.md
+    - "В. В. Некруткину от выпускников": staff/nekrutkin.md
   - "On-line курсовые работы/НИР/Учебная практика для 1 и 2 курсов":
     - Overview: research/index.md
     - "Что это такое": research/readme.md
     - "Список задач": research/contents.md
   - "Информация для учебы":
     - Overview: study/index.md
-    - "Вопросы к экзаменам": study/questions.md
-    - "Аспирантура": study/asp/index.md
-    - "Литература": books/index.md
-    - "Материалы от В.В.Некруткина": books/vv.md
-    - "Учеба: Весна 2024/25": study/spring2025/index.md
-    - "Учеба: Осень 2025/26": study/fall2025/index.md
-    - "Учеба: Весна 2025/26": study/spring2026/index.md
     - "Учеба: Осень 2026/27": study/fall2026/index.md
+    - "Учеба: Весна 2025/26": study/spring2026/index.md
+    - "Учеба: Осень 2025/26": study/fall2025/index.md
+    - "Учеба: Весна 2024/25": study/spring2025/index.md
+    - "Материалы от В. В. Некруткина": books/vv.md
   - "Диссертации": phd.md
   - "LaTeX/TeX": latex/index.md
   - "Учеба (архив)":
